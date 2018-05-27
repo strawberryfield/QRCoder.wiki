@@ -29,7 +29,7 @@ If you're living on the edge and want to use the really latest release, you can 
 
 #### 2.3 Development and sourcecode
 
-If you want to have a look into the source or develop a new feature, just fork the repository or download the source code from the [repository's main page](https://github.com/codebude/QRCoder).
+If you want to have a look into the source or develop a new feature, just fork the repository or download the source code from the [repository's main page](https://github.com/strawberryfield/QRCoder).
 
 ## 3. Basic usage
 After successful installtion of the QRCoder binary you can create your first QRCode with just a few lines of code. First import QRCoder via *using*-statement.

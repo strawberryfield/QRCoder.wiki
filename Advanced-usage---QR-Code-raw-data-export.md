@@ -56,7 +56,7 @@ The first three bytes of each raw export file contain the bytes 0x51, 0x52 and 0
 **Byte[4]:**
 The fourth byte, the only byte of the header, contains the side length of a QR Code which is saved in the data blob. For example, look at the following image.
 
-![QR code sample side-length](https://raw.githubusercontent.com/codebude/QRCoder/master/.github/docu/qr-code-sidelength.png)  
+![QR code sample side-length](https://raw.githubusercontent.com/strawberryfield/QRCoder/master/.github/docu/qr-code-sidelength.png)  
 *There are 8 white "border blocks" (=quietZone) + 21 QR code modules per row. In this case the fourth byte had a value of 29.*  
 
 **Bytes[5-n]:**
@@ -64,7 +64,7 @@ The bytes from index 5 to the end of file contains the modules. Each byte contai
 
 To read the QR code data, process the bits of the bytes by looping over all bytes and converting them into the data needed. For example, an array of `8 * side_length` bytes - one per module, an array of `3 * (8 * side_length)` bytes - one RGB color per module, etc.  
 
-![QR code sample encoding](https://raw.githubusercontent.com/codebude/QRCoder/master/.github/docu/qr-code-raw-format-example.png)  
+![QR code sample encoding](https://raw.githubusercontent.com/strawberryfield/QRCoder/master/.github/docu/qr-code-raw-format-example.png)  
 *Displays one sample byte of encoded raw data. 91 == 01011011, which is interpreted as above.*  
 
   

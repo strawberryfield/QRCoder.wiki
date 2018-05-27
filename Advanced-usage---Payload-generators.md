@@ -872,7 +872,7 @@ Use it to share links/websites.
 #### How to use it - simple way
 
 ```csharp
-Url generator = new Url("https://github.com/codebude/QRCoder/");
+Url generator = new Url("https://github.com/strawberryfield/QRCoder/");
 string payload = generator.ToString();
 
 QRCodeGenerator qrGenerator = new QRCodeGenerator();

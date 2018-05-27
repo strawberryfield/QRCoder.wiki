@@ -1,4 +1,4 @@
-![QRCoder Logo](/codebude/QRCoder/wiki/images/Logo.png "QRCoder Logo")
+![QRCoder Logo](/strawberryfield/QRCoder/wiki/images/Logo.png "QRCoder Logo")
 
 ### Forked version managed by [Roberto Ceccarelli «The Strawberry Field»](https://strawberryfield.altervista.org)
 
@@ -12,11 +12,11 @@
 ## 1. What is QRCoder?
 QRCoder is a .NET library, completely written in C#, which enables you to generate QR Codes as defined by ISO/IEC 18004. The main target of the QRCoder library is to deliver a small and easy to use solution, which has no dependencies to other libraries or network stacks. (Like QR Code generators which are relying on online services which makes them vulnerable/slow in some cases.) 
 
-Although simplicity is one of the main goals, QRCoder is really flexible - in both "output formats" as well as in "payload types". Payload types? Yes, QRCoder brings its own "payload generator", which helps you to create a big list of different payload types to generate special QR codes like "WiFi QR Codes", "Girocodes", "SwissQRCodes" and many more (see [full list of payload generators](https://github.com/codebude/QRCoder/wiki/Advanced-usage---Payload-generators)).
+Although simplicity is one of the main goals, QRCoder is really flexible - in both "output formats" as well as in "payload types". Payload types? Yes, QRCoder brings its own "payload generator", which helps you to create a big list of different payload types to generate special QR codes like "WiFi QR Codes", "Girocodes", "SwissQRCodes" and many more (see [full list of payload generators](https://github.com/strawberryfield/QRCoder/wiki/Advanced-usage---Payload-generators)).
 
 ### 1.1. How to use QRCoder?
 
-If you are not interested in general-/background information, but want to start coding right now, then have a look at our ["How to"-Page](https://github.com/codebude/QRCoder/wiki/How-to-use-QRCoder).
+If you are not interested in general-/background information, but want to start coding right now, then have a look at our ["How to"-Page](https://github.com/strawberryfield/QRCoder/wiki/How-to-use-QRCoder).
 
 
 ## 2. What can and can't QRCoder do for you?
