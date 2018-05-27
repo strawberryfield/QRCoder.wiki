@@ -47,14 +47,15 @@ If you don't like flexibility or just want to get fast results, don't panic. For
 
 At the moment the following renderers are implemented:
 
-* QRCode (Returns a Bitmap object which can be saved as .bmp, .jpg, .png, .gif, ...)
-* AsciiQRCode (Returns a string or string[] which contains the QR code as "ASCII art", built just out of ASCII chars.)
-* Base64QRCode (Returns the QR Code as Base64 image which can be embedded in websites, etc.)
-* BitmapByteQRCode (Returns a Byte-Array which contains a Bitmap. This works as best on platforms which don't support System.Drawing)
-* PngByteQRCode (Returns a Byte-Array which contains a PNG image. This works as best on platforms which don't support System.Drawing)
-* SvgQRCode (Returns a String which contains the QR Code as SVG vector graphic)
-* UnityQRCode (Returns a Texture2D object for usage in Unity projects)
-* XamlQRCode (Returns a scalable vector XAML object tree to be used in XAML-based apps like WPF, Silverlight, ...)
+* [QRCode](Advanced-usage---QR-Code-renderers#21-qrcode-renderer-in-detail) (Returns a Bitmap object which can be saved as .bmp, .jpg, .png, .gif, ...)
+* [AsciiQRCode](Advanced-usage---QR-Code-renderers#22-asciiqrcode-renderer-in-detail) (Returns a string or string[] which contains the QR code as "ASCII art", built just out of ASCII chars.)
+* [Base64QRCode](Advanced-usage---QR-Code-renderers#23-base64qrcode-renderer-in-detail) (Returns the QR Code as Base64 image which can be embedded in websites, etc.)
+* [BitmapByteQRCode](Advanced-usage---QR-Code-renderers#24-bitmapbyteqrcode-renderer-in-detail) (Returns a Byte-Array which contains a Bitmap. This works as best on platforms which don't support System.Drawing)
+* [PngByteQRCode](Advanced-usage---QR-Code-renderers#25-pngbyteqrcode-renderer-in-detail) (Returns a Byte-Array which contains a PNG image. This works as best on platforms which don't support System.Drawing)
+* [SvgQRCode](Advanced-usage---QR-Code-renderers#26-svgqrcode-renderer-in-detail) (Returns a String which contains the QR Code as SVG vector graphic)
+* [UnityQRCode](Advanced-usage---QR-Code-renderers#27-unityqrcode-renderer-in-detail) (Returns a Texture2D object for usage in Unity projects)
+* [XamlQRCode](Advanced-usage---QR-Code-renderers#28-xamlqrcode-renderer-in-detail) (Returns a scalable vector XAML object tree to be used in XAML-based apps like WPF, Silverlight, ...)
+* [PostscriptQRCode](Advanced-usage---QR-Code-renderers#29-postscriptqrcode-renderer-in-detail) (Returns a string which contains the QR Code as a Postscript or Encapsulated Postript file)
 
 We would be proud to see your renderer in this list, too. So feel free to write a new renderer and contribute it to this project.
 

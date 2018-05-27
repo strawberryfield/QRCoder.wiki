@@ -513,7 +513,7 @@ The object tree returned can be assigned to an System.Windows.Controls.Image (<I
 **Classname/Classfile:** PostscriptQRCode / PostsscriptQRCode.cs
 
 #### When to use?
-Use this if you want to print the QR code in a huge size or when dealing with scalable (in sense of screensize) web applications. The PostscriptQRCode returns a scalable vector graphic which never gets blurry by its nature.
+Use this if you want to print the QR code on a postscript printer, or if youwant to create a pdf file
 
 #### How to use it - simple way
 ```csharp
@@ -531,6 +531,7 @@ There are six overloads:
 |Parameter name|Type|Default|Description|
 |---|---|---|---|
 |pointsPerModule|int||The point per b/w QR code module. This x module count = ViewBox size |
+|epsMode|bool|false|If true create the file as Encapsulated Postscript (EPS)|
 
 **Overload 2** *(Return type: string)*
 
@@ -538,7 +539,7 @@ There are six overloads:
 |---|---|---|---|
 |viewBox|Size||Size of the Postscript viewbox|
 |drawQuietZones|bool|true|If true a white border is drawn around the whole QR Code|
-|sizingMode|SizingMode|SizingMode.WidthHeightAttribute|Changes how the size attributes of main `<svg>`-tag are created. Either `width="xxx" height="xxx"` (=*SizingMode.WidthHeightAttribute*) or `viewBox="0 0 xxx xxx"` (=*SizingMode.ViewBoxAttribute*) is used.|
+|epsMode|bool|false|If true create the file as Encapsulated Postscript (EPS)|
 
 **Overload 3** *(Return type: string)*
 
@@ -548,7 +549,7 @@ There are six overloads:
 |darkColor|Color||The color of the dark/black modules|
 |lightColor|Color||The color of the light/white modules|
 |drawQuietZones|bool|true|If true a white border is drawn around the whole QR Code|
-|sizingMode|SizingMode|SizingMode.WidthHeightAttribute|Changes how the size attributes of main `<svg>`-tag are created. Either `width="xxx" height="xxx"` (=*SizingMode.WidthHeightAttribute*) or `viewBox="0 0 xxx xxx"` (=*SizingMode.ViewBoxAttribute*) is used.|
+|epsMode|bool|false|If true create the file as Encapsulated Postscript (EPS)|
 
 **Overload 4** *(Return type: string)*
 
@@ -558,7 +559,7 @@ There are six overloads:
 |darkColorHtmlHex|string||The color of the dark/black modules in hex (e.g. #000000) representation|
 |lightColorHtmlHex|string||The color of the light/white modules in hex (e.g. #ffffff) representation|
 |drawQuietZones|bool|true|If true a white border is drawn around the whole QR Code|
-|sizingMode|SizingMode|SizingMode.WidthHeightAttribute|Changes how the size attributes of main `<Postscript>`-tag are created. Either `width="xxx" height="xxx"` (=*SizingMode.WidthHeightAttribute*) or `viewBox="0 0 xxx xxx"` (=*SizingMode.ViewBoxAttribute*) is used.|
+|epsMode|bool|false|If true create the file as Encapsulated Postscript (EPS)|
 
 **Overload 5** *(Return type: string)*
 
@@ -568,7 +569,7 @@ There are six overloads:
 |darkColor|Color||The color of the dark/black modules|
 |lightColor|Color||The color of the light/white modules|
 |drawQuietZones|bool|true|If true a white border is drawn around the whole QR Code|
-|sizingMode|SizingMode|SizingMode.WidthHeightAttribute|Changes how the size attributes of main `<Postscript>`-tag are created. Either `width="xxx" height="xxx"` (=*SizingMode.WidthHeightAttribute*) or `viewBox="0 0 xxx xxx"` (=*SizingMode.ViewBoxAttribute*) is used.|
+|epsMode|bool|false|If true create the file as Encapsulated Postscript (EPS)|
 
 **Overload 6** *(Return type: string)*
 
@@ -578,8 +579,8 @@ There are six overloads:
 |darkColorHtmlHex|string||The color of the dark/black modules in hex (e.g. #000000) representation|
 |lightColorHtmlHex|string||The color of the light/white modules in hex (e.g. #ffffff) representation|
 |drawQuietZones|bool|true|If true a white border is drawn around the whole QR Code|
-|sizingMode|SizingMode|SizingMode.WidthHeightAttribute|Changes how the size attributes of main `<svg>`-tag are created. Either `width="xxx" height="xxx"` (=*SizingMode.WidthHeightAttribute*) or `viewBox="0 0 xxx xxx"` (=*SizingMode.ViewBoxAttribute*) is used.|
+|epsMode|bool|false|If true create the file as Encapsulated Postscript (EPS)|
 
 #### Good to know
-The string returned just contains the plain Postscript. You can save it to file via *StreamWriter*-class or *File.WriteAllText*-method or you can embed into a website. But don't forget to write the correct tags around the Postscript string. (Have a look [here](https://www.sitepoint.com/add-svg-to-web-page/).)
+The string returned just contains the plain Postscript. You can save it to file via *StreamWriter*-class or *File.WriteAllText*-method.
 
